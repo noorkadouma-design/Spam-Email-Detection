@@ -85,5 +85,7 @@ Run the application:
 ```bash
 streamlit run app.py
 ```
+<img width="1091" height="785" alt="image" src="https://github.com/user-attachments/assets/5eb0b714-b12e-451a-82a1-aae48424f168" />
+<img width="1127" height="628" alt="image" src="https://github.com/user-attachments/assets/2fbf3c7e-e842-41b0-b59e-d4c284db66f4" />
 
 ## 👩‍💻 Author Nurhan Kadouma
